@@ -1,0 +1,25 @@
+{
+  "name": "WA Family Law Case Record",
+  "short_name": "Case Record",
+  "description": "Private chronology, communication and evidence record for WA family-law matters.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5F6F1",
+  "theme_color": "#1F4B4A",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
